@@ -1,0 +1,20 @@
+entryPoints:
+  web:
+    address: ":80"
+  websecure:
+    address: ":443"
+
+providers:
+  docker:
+    endpoint: "unix:///var/run/docker.sock"
+    exposedByDefault: false
+
+api:
+  dashboard: true
+certificatesResolvers:
+  resolver:
+    acme:
+      email: "example@gmail.com"
+      storage: "/certs/acme.json"
+      httpChallenge:
+        entryPoint: web
