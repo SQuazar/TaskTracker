@@ -31,8 +31,10 @@ services:
       - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/taskflow
       - SPRING_DATASOURCE_USERNAME=taskflow
       - SPRING_DATASOURCE_PASSWORD=taskflow
-      - SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_GITHUB_REDIRECT-URI=https://example.com/login/oauth2/code/{registrationId}
+      - GITHUB_REDIRECT_UR=https://example.com/login/oauth2/code/{registrationId}
       - GITHUB_SUCCESS_URL=https://example.com/login/success
+      - GITHUB_CLIENT_ID=client_id
+      - GITHUB_CLIENT_SECRET=client_secret
       - JWT_SECRET=92b9febc-c3fe-470a-8e1f-46c8c0cc9919
     labels:
       - "traefik.enable=true"
