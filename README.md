@@ -31,7 +31,7 @@ services:
       - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/taskflow
       - SPRING_DATASOURCE_USERNAME=taskflow
       - SPRING_DATASOURCE_PASSWORD=taskflow
-      - GITHUB_REDIRECT_UR=https://example.com/login/oauth2/code/{registrationId}
+      - GITHUB_REDIRECT_URI=https://example.com/login/oauth2/code/{registrationId}
       - GITHUB_SUCCESS_URL=https://example.com/login/success
       - GITHUB_CLIENT_ID=client_id
       - GITHUB_CLIENT_SECRET=client_secret
